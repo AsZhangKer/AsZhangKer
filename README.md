@@ -28,8 +28,8 @@ site:     zker.top
 stack:    [Java, JavaScript, Python, C#, C++]
 ```
 
-**领域** — Minecraft 服务端插件 / 启动器 / 客户端 · Agent 工具 · 自动化
-**主页** — [zker.top](https://zker.top) · **仓库** — [全部 40 个 →](https://github.com/AsZhangKer?tab=repositories)
+**领域** — Minecraft 服务端插件 / mc启动器 /   Agent harness / 自动化
+**主页** — [zker.top](https://zker.top) · **仓库** — [全部 →](https://github.com/AsZhangKer?tab=repositories)
 
 ---
 
