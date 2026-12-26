@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="410" viewBox="0 0 1280 410" role="img" aria-label="GitHub stats snapshot for AsZhangKer">
+  <defs>
+    <pattern id="dh" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#161616" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="410" fill="#0D0D0D"/>
+  <rect width="1280" height="410" fill="url(#dh)"/>
+  <rect x="1" y="1" width="1278" height="408" fill="none" stroke="#262626"/>
+
+  <!-- ==== row 1: 4 stat cells ==== -->
+  <rect x="40" y="34" width="26" height="4" fill="#FFFA00"/>
+  <text x="40" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="3" fill="#8E8E8E">PUBLIC REPOS</text>
+  <text x="40" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F5F3">40</text>
+
+  <rect x="360" y="34" width="26" height="4" fill="#FFFA00"/>
+  <text x="360" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="3" fill="#8E8E8E">TOTAL STARS</text>
+  <text x="360" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F5F3">29</text>
+
+  <rect x="680" y="34" width="26" height="4" fill="#FFFA00"/>
+  <text x="680" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="3" fill="#8E8E8E">FOLLOWERS</text>
+  <text x="680" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F5F3">3</text>
+
+  <rect x="1000" y="34" width="26" height="4" fill="#FFFA00"/>
+  <text x="1000" y="66" font-family="'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="3" fill="#8E8E8E">ON GITHUB SINCE</text>
+  <text x="1000" y="134" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="#F5F5F3">2024</text>
+
+  <line x1="320" y1="24" x2="320" y2="140" stroke="#262626"/>
+  <line x1="640" y1="24" x2="640" y2="140" stroke="#262626"/>
+  <line x1="960" y1="24" x2="960" y2="140" stroke="#262626"/>
+
+  <line x1="0" y1="152" x2="1280" y2="152" stroke="#262626"/>
+
+  <!-- ==== row 2: language mix by repo count ==== -->
+  <text x="40" y="194" font-family="'Cascadia Code', Consolas, monospace" font-size="13" letter-spacing="3" fill="#FFFA00">// LANGUAGE MIX (BY REPO COUNT)</text>
+  <text x="1240" y="194" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="12" letter-spacing="2" fill="#8E8E8E">SNAPSHOT 2026-12</text>
+
+  <!-- track -->
+  <rect x="170" y="216" width="820" height="12" fill="#1A1A1A"/>
+  <rect x="170" y="244" width="820" height="12" fill="#1A1A1A"/>
+  <rect x="170" y="272" width="820" height="12" fill="#1A1A1A"/>
+  <rect x="170" y="300" width="820" height="12" fill="#1A1A1A"/>
+  <rect x="170" y="328" width="820" height="12" fill="#1A1A1A"/>
+  <rect x="170" y="356" width="820" height="12" fill="#1A1A1A"/>
+
+  <!-- bars -->
+  <rect x="170" y="216" width="820" height="12" fill="#FFFA00"/>
+  <rect x="170" y="244" width="492" height="12" fill="#FFFA00"/>
+  <rect x="170" y="272" width="328" height="12" fill="#FFFA00"/>
+  <rect x="170" y="300" width="328" height="12" fill="#FFFA00"/>
+  <rect x="170" y="328" width="164" height="12" fill="#FFFA00"/>
+  <rect x="170" y="356" width="164" height="12" fill="#FFFA00"/>
+
+  <!-- labels -->
+  <text x="40" y="227" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">HTML</text>
+  <text x="1008" y="227" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">5</text>
+
+  <text x="40" y="255" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">JavaScript</text>
+  <text x="680" y="255" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">3</text>
+
+  <text x="40" y="283" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">Java</text>
+  <text x="516" y="283" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">2</text>
+
+  <text x="40" y="311" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">C#</text>
+  <text x="516" y="311" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">2</text>
+
+  <text x="40" y="339" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">Python</text>
+  <text x="352" y="339" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">1</text>
+
+  <text x="40" y="367" font-family="'Cascadia Code', Consolas, monospace" font-size="15" fill="#DEDEDE">C++</text>
+  <text x="352" y="367" font-family="'Cascadia Code', Consolas, monospace" font-size="13" fill="#8E8E8E">1</text>
+</svg>
